@@ -1,0 +1,4 @@
+.window_state.json
+*.lock
+__pycache__/
+*.pyc
